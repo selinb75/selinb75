@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I'm Selin! 👋
 
-<!--
-**selinb75/selinb75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Graduate | Python Developer | AI & Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+I'm passionate about software development and artificial intelligence. I enjoy exploring new technologies and building projects that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Areas of Interest
+
+- Machine Learning & Deep Learning
+- Natural Language Processing (NLP)
+- Computer Vision
+- Data Science
+- Backend Development
+
+💻 Technologies & Tools
+
+- Languages: Python, SQL, Dart
+- AI & ML: Scikit-learn, TensorFlow, Hugging Face
+- Backend: Django
+- Mobile: Flutter
+- Data Analysis: Pandas, NumPy, Matplotlib
+- Tools: Git, GitHub, Google Colab
+
+📌 Currently Learning
+
+- Large Language Models (LLMs)
+- Computer Vision
+- Deep Learning
+- Mobile Application Development
+
+📫 Connect with Me
+
+- GitHub: "@selinb75" (https://github.com/selinb75)
