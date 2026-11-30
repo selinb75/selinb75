@@ -28,6 +28,3 @@ I'm passionate about software development and artificial intelligence. I enjoy e
 - Deep Learning
 - Mobile Application Development
 
-📫 Connect with Me
-
-- GitHub: "@selinb75" (https://github.com/selinb75)
