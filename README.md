@@ -16,7 +16,7 @@ I'm passionate about software development and artificial intelligence. I enjoy e
 
 - Languages: Python, SQL, Dart
 - AI & ML: Scikit-learn, TensorFlow, Hugging Face
-- Backend: Django , Node Js 
+- Backend: Django , Node.js 
 - Mobile: Flutter
 - Data Analysis: Pandas, NumPy, Matplotlib
 - Tools: Git, GitHub, Google Colab
