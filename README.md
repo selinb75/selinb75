@@ -1,8 +1,6 @@
 Hi, I'm Selin! 👋
 
-Computer Science Graduate | Python Developer | AI & Machine Learning Enthusiast
-
-I'm passionate about software development and artificial intelligence. I enjoy exploring new technologies and building projects that solve real-world problems.
+I'm a Computer Science graduate with a strong interest in software development and artificial intelligence. I enjoy learning new technologies, improving my skills, and turning what I learn into projects. I'm especially interested in Python, machine learning, deep learning, and natural language processing.
 
 🚀 Areas of Interest
 
